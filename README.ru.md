@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=600&size=28&pause=1000&color=b30000&center=true&vCenter=true&width=550&lines=Привет%2C+я+Вадим+%F0%9F%91%8B;Python+Backend+Developer;FastAPI+%7C+Asyncio+%7C+Databases;Боты+%26+Серверная+Архитектура" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=600&size=28&pause=1000&color=ffffff&center=true&vCenter=true&width=550&lines=Привет%2C+я+Вадим+%F0%9F%91%8B;Python+Backend+Developer;FastAPI+%7C+Asyncio+%7C+Databases;Боты+%26+Серверная+Архитектура" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=florichdev&style=flat-square&color=b30000"/>
+<img src="https://komarev.com/ghpvc/?username=florichdev&style=flat-square&color=000000"/>
 <p align="center">
   <a href="./README.md">🇺🇸 English</a> | 
   <a href="./README.ru.md">🇷🇺 Русский</a>
