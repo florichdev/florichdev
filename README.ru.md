@@ -1,85 +1,95 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=600&size=28&pause=1000&color=2563EB&center=true&vCenter=true&width=550&lines=Привет%2C+я+Вадим+%F0%9F%91%8B;Python+Backend+Developer;FastAPI+%7C+Asyncio+%7C+Databases;Боты+%26+Серверная+Архитектура" />
+# Вадим Флорич
 
-<br/>
+**Python Backend · Автоматизация · Telegram-боты · CRM-интеграции**
 
-<img src="https://komarev.com/ghpvc/?username=florichdev&style=flat-square&color=000000"/>
-<p align="center">
-  <a href="./README.md">🇺🇸 English</a> | 
-  <a href="./README.ru.md">🇷🇺 Русский</a>
+<p>
+  <a href="./README.md">English</a> ·
+  <a href="./README.ru.md"><strong>🇷🇺 Русский</strong></a>
+</p>
+
+<p>
+  <a href="https://florichdev.github.io/"><img src="https://img.shields.io/badge/Портфолио-florichdev.github.io-18181B?style=flat-square" alt="Портфолио"/></a>
+  <a href="https://t.me/vflorich"><img src="https://img.shields.io/badge/Telegram-@vflorich-18181B?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="https://kwork.ru/user/florichdev"><img src="https://img.shields.io/badge/Kwork-5.0%20%E2%98%85%20%7C%2020%2B%20заказов-18181B?style=flat-square" alt="Kwork"/></a>
+  <a href="mailto:florichdev@gmail.com"><img src="https://img.shields.io/badge/Email-florichdev@gmail.com-18181B?style=flat-square" alt="Email"/></a>
 </p>
 
 </div>
 
 ---
 
-## 👨‍💻 Обо мне
+## Обо мне
 
 ```yaml
-Имя: Вадим
-Локация: Россия
-Специализация: Python Backend & Telegram Bot Developer
-Ключевые навыки: FastAPI, Asyncio, Aiogram 3, PostgreSQL, Redis, Docker
-Формат работы: Проекты под ключ, фриланс, долгосрочное сотрудничество
-Статистика: 15+ коммерческих проектов в проде, 100% сдача в срок, рейтинг 5.0
+Имя: Вадим Флорич
+Локация: Россия (МСК / UTC+3)
+Фокус: Python Backend, автоматизация, Telegram-боты и CRM-интеграции
+Основной стек: Python 3.12, FastAPI, aiogram 3, aiohttp, Flask, PostgreSQL, SQLite, SQLAlchemy 2.0
+Опыт: 20+ выполненных заказов, рейтинг 5.0, 100% сдача в срок
 ```
 
-- 🤖 **Telegram-боты и Mini Apps:** проектирую отказоустойчивые решения любой сложности (FSM, прием платежей Crypto / ЮKassa / Stripe, подписки, вебхуки, админки).
-- ⚙️ **Backend & REST API:** надежные серверные архитектуры на FastAPI и Flask, валидация данных, авторизация (JWT / OAuth2).
-- 🗄️ **Базы данных & Кэширование:** проектирование схем (PostgreSQL, SQLite, Redis), миграции Alembic, оптимизация сложных запросов.
-- 🕷️ **Парсинг & Автоматизация:** асинхронный скрапинг, обход блокировок, фоновые очереди задач, выгрузка в БД / Excel / Google Sheets.
-- 🌐 **Full-cycle подход:** знание фронтенда (React, TypeScript) позволяет сдавать проекты под ключ с удобным веб-интерфейсом или Mini App.
+- **Telegram-боты и веб-админки:** сценарии на FSM, приём платежей (Telegram Stars, криптовалюта, локальные платёжные шлюзы), подписки, вебхуки и панели управления на `aiogram 3`, `FastAPI` и `Flask`.
+- **Backend & REST API:** структурированные асинхронные сервисы на `FastAPI`, `aiohttp` и `Pydantic`, сессионная авторизация, логирование действий и покрытие автотестами на `pytest`.
+- **Базы данных и миграции:** проектирование схем под `PostgreSQL` и `SQLite`, асинхронный `SQLAlchemy 2.0`, версионирование миграций через `Alembic`.
+- **Парсинг и автоматизация:** сбор и дедупликация данных, автоматизация рутинных процессов на `Playwright`, `httpx` и `BeautifulSoup`, фоновые задачи по расписанию, выгрузка в БД, Excel и Google Sheets.
+- **UI и пет-проекты:** веб-интерфейсы и портфолио на `React` / `JavaScript`, а также нативные Android-приложения на `Kotlin` и `Jetpack Compose`.
 
 ---
 
-## 📬 Контакты
+## Избранные проекты
 
-- 💬 Telegram: **[@vflorich](https://t.me/vflorich)**
-- 💼 Портфолио: **[florichdev.github.io](https://florichdev.github.io/)**
-- ⭐️ Kwork: **[florichdev](https://kwork.ru/user/florichdev)**
-- 📧 Email: **florichdev@gmail.com**
-
----
-
-## 🧩 Технологический стек
-
-### Core & Backend
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/aiogram_3-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="aiogram"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"/>
-<img src="https://img.shields.io/badge/Asyncio-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Asyncio"/>
-</p>
-
-### Базы данных & Хранение
-<p align="center">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-<img src="https://img.shields.io/badge/Alembic-000000?style=for-the-badge&logo=python&logoColor=white" alt="Alembic"/>
-</p>
-
-### DevOps & Деплой
-<p align="center">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/Linux_Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
-<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest"/>
-</p>
-
-### Frontend & WebApps (Интерфейсы и админки)
-<p align="center">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-</p>
+| Проект | Описание | Стек | Ссылки |
+| :--- | :--- | :--- | :--- |
+| **[standoff2-sticker-market](https://github.com/florichdev/standoff2-sticker-market)** | P2P-бот и веб-админка на FastAPI для торговли игровыми активами: анонимный чат сделок, оплата через Telegram Stars, реферальная система и автотесты. | `Python` `aiogram 3` `FastAPI` `PostgreSQL` `SQLAlchemy 2.0` `Alembic` `Pytest` | [Репозиторий](https://github.com/florichdev/standoff2-sticker-market) |
+| **[habittrack](https://github.com/florichdev/habittrack)** | Минималистичный offline-first трекер привычек для Android и кроссплатформенного PWA с сериями и локальным хранением данных. | `Kotlin` `Jetpack Compose` `PWA` `JavaScript` | [Репозиторий](https://github.com/florichdev/habittrack) · [Live PWA](https://florichdev.github.io/habittrack/) |
+| **[telegram-ecommerce-flask-admin](https://github.com/florichdev/telegram-ecommerce-flask-admin)** | Telegram-магазин с каталогом, корзиной, оформлением заказов и веб-админкой на Flask. | `Python` `aiogram` `Flask` `SQLite` `Jinja2` | [Репозиторий](https://github.com/florichdev/telegram-ecommerce-flask-admin) |
+| **[OCR-Screen-Translator](https://github.com/florichdev/OCR-Screen-Translator)** | Десктопная утилита для захвата области экрана, распознавания текста (OCR) и быстрого перевода. | `Python` `Flet` `EasyOCR` | [Репозиторий](https://github.com/florichdev/OCR-Screen-Translator) |
 
 ---
 
+## Технологический стек
+
+**Backend и боты**
+<p>
+  <img src="https://img.shields.io/badge/Python_3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/aiogram_3-2CA5E0?style=flat-square&logo=telegram&logoColor=white" alt="aiogram 3"/>
+  <img src="https://img.shields.io/badge/aiohttp-2C5BB4?style=flat-square&logo=aiohttp&logoColor=white" alt="aiohttp"/>
+  <img src="https://img.shields.io/badge/Flask-18181B?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+  <img src="https://img.shields.io/badge/SQLAlchemy_2.0-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy 2.0"/>
+  <img src="https://img.shields.io/badge/Asyncio-3776AB?style=flat-square&logo=python&logoColor=white" alt="Asyncio"/>
+</p>
+
+**Базы данных, тестирование и автоматизация**
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/Alembic-18181B?style=flat-square&logo=python&logoColor=white" alt="Alembic"/>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"/>
+  <img src="https://img.shields.io/badge/httpx-18181B?style=flat-square&logo=python&logoColor=white" alt="httpx"/>
+  <img src="https://img.shields.io/badge/BeautifulSoup-18181B?style=flat-square&logo=python&logoColor=white" alt="BeautifulSoup"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Linux_(базовый)-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+</p>
+
+**Дополнительный стек (Mobile и Web UI)**
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+</p>
+
+---
+
+## Контакты
+
+- Telegram: **[@vflorich](https://t.me/vflorich)**
+- Портфолио: **[florichdev.github.io](https://florichdev.github.io/)**
+- Kwork: **[florichdev](https://kwork.ru/user/florichdev)**
+- Email: **florichdev@gmail.com**
