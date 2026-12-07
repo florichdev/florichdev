@@ -2,7 +2,7 @@
 
 # Вадим Флорич
 
-**Python Backend · Автоматизация · Telegram-боты · CRM-интеграции**
+**Python Backend · Fullstack · Автоматизация · Telegram-боты · CRM-интеграции**
 
 <p>
   <a href="./README.md">English</a> ·
@@ -25,7 +25,7 @@
 ```yaml
 Имя: Вадим Флорич
 Локация: Россия (МСК / UTC+3)
-Фокус: Python Backend, автоматизация, Telegram-боты и CRM-интеграции
+Фокус: Python Backend, Fullstack (React/JS), автоматизация, Telegram-боты и CRM
 Основной стек: Python 3.12, FastAPI, aiogram 3, aiohttp, Flask, PostgreSQL, SQLite, SQLAlchemy 2.0
 Опыт: 20+ выполненных заказов, рейтинг 5.0, 100% сдача в срок
 ```
@@ -43,6 +43,7 @@
 | Проект | Описание | Стек | Ссылки |
 | :--- | :--- | :--- | :--- |
 | **[standoff2-sticker-market](https://github.com/florichdev/standoff2-sticker-market)** | P2P-бот и веб-админка на FastAPI для торговли игровыми активами: анонимный чат сделок, оплата через Telegram Stars, реферальная система и автотесты. | `Python` `aiogram 3` `FastAPI` `PostgreSQL` `SQLAlchemy 2.0` `Alembic` `Pytest` | [Репозиторий](https://github.com/florichdev/standoff2-sticker-market) |
+| **[wb-fbs-stocks-sync](https://github.com/florichdev/wb-fbs-stocks-sync)** | Отказоустойчивый сервис синхронизации остатков FBS и маркировки «Честный ЗНАК» для Wildberries API v3 с веб-дашбордом на FastAPI, 409-бисекцией, Circuit Breaker и 24 автотестами. | `Python` `FastAPI` `httpx` `Pydantic v2` `SQLite` `Pytest` | [Репозиторий](https://github.com/florichdev/wb-fbs-stocks-sync) |
 | **[habittrack](https://github.com/florichdev/habittrack)** | Минималистичный offline-first трекер привычек для Android и кроссплатформенного PWA с сериями и локальным хранением данных. | `Kotlin` `Jetpack Compose` `PWA` `JavaScript` | [Репозиторий](https://github.com/florichdev/habittrack) · [Live PWA](https://florichdev.github.io/habittrack/) |
 | **[telegram-ecommerce-flask-admin](https://github.com/florichdev/telegram-ecommerce-flask-admin)** | Telegram-магазин с каталогом, корзиной, оформлением заказов и веб-админкой на Flask. | `Python` `aiogram` `Flask` `SQLite` `Jinja2` | [Репозиторий](https://github.com/florichdev/telegram-ecommerce-flask-admin) |
 | **[OCR-Screen-Translator](https://github.com/florichdev/OCR-Screen-Translator)** | Десктопная утилита для захвата области экрана, распознавания текста (OCR) и быстрого перевода. | `Python` `Flet` `EasyOCR` | [Репозиторий](https://github.com/florichdev/OCR-Screen-Translator) |

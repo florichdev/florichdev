@@ -2,7 +2,7 @@
 
 # Vadim Florich
 
-**Python Backend · Automation · Telegram Bots · CRM Integrations**
+**Python Backend · Fullstack · Automation · Telegram Bots · CRM Integrations**
 
 <p>
   <a href="./README.md"><strong>English</strong></a> ·
@@ -25,7 +25,7 @@
 ```yaml
 Name: Vadim Florich
 Location: Russia (MSK / UTC+3)
-Focus: Python Backend, Automation, Telegram Bots & CRM Integrations
+Focus: Python Backend, Fullstack (React/JS), Automation, Telegram Bots & CRM
 Core Stack: Python 3.12, FastAPI, aiogram 3, aiohttp, Flask, PostgreSQL, SQLite, SQLAlchemy 2.0
 Track Record: 20+ completed orders, 5.0 rating, 100% on-time delivery
 ```
@@ -43,6 +43,7 @@ Track Record: 20+ completed orders, 5.0 rating, 100% on-time delivery
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **[standoff2-sticker-market](https://github.com/florichdev/standoff2-sticker-market)** | P2P trading bot & FastAPI admin panel with anonymous buyer-seller chat, Telegram Stars monetization, referral engine, and automated tests. | `Python` `aiogram 3` `FastAPI` `PostgreSQL` `SQLAlchemy 2.0` `Alembic` `Pytest` | [Repo](https://github.com/florichdev/standoff2-sticker-market) |
+| **[wb-fbs-stocks-sync](https://github.com/florichdev/wb-fbs-stocks-sync)** | Fault-tolerant Wildberries API v3 FBS stock sync & Chestny ZNAK (SGTIN) marking service with FastAPI dashboard, 409 batch bisection, zero-stock Circuit Breaker, and 24 Pytest tests. | `Python` `FastAPI` `httpx` `Pydantic v2` `SQLite` `Pytest` | [Repo](https://github.com/florichdev/wb-fbs-stocks-sync) |
 | **[habittrack](https://github.com/florichdev/habittrack)** | Minimalist offline-first habit tracker for Android and installable cross-platform PWA with streaks and local persistence. | `Kotlin` `Jetpack Compose` `PWA` `JavaScript` | [Repo](https://github.com/florichdev/habittrack) · [Live PWA](https://florichdev.github.io/habittrack/) |
 | **[telegram-ecommerce-flask-admin](https://github.com/florichdev/telegram-ecommerce-flask-admin)** | Telegram e-commerce storefront with product catalog, cart, order workflow, and Flask web administration panel. | `Python` `aiogram` `Flask` `SQLite` `Jinja2` | [Repo](https://github.com/florichdev/telegram-ecommerce-flask-admin) |
 | **[OCR-Screen-Translator](https://github.com/florichdev/OCR-Screen-Translator)** | Cross-platform desktop utility for screen-region OCR text capture and instant translation. | `Python` `Flet` `EasyOCR` | [Repo](https://github.com/florichdev/OCR-Screen-Translator) |
